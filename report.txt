@@ -1,0 +1,354 @@
+Loading solution 'C:\Users\ilius\source\repos\Labs\PAREBRIK_ALIVIE\PAREBRIK_ALIVIE.sln'...
+Analyze solution 'C:\Users\ilius\source\repos\Labs\PAREBRIK_ALIVIE\PAREBRIK_ALIVIE.sln'
+Analyze 'PAREBRIK_ALIVIE' 1/1
+  Form1.cs(16,7): warning CS0105: Директива using для "System.Diagnostics" ранее встречалась в этом пространстве имен
+  ClassMainCharacter.cs(207,13): warning CS0162: Обнаружен недостижимый код
+  Form1.cs(2490,34): warning CS0168: Переменная "ex" объявлена, но ни разу не использована.
+  Form1.cs(2404,28): warning CS1998: В данном асинхронном методе отсутствуют операторы await, поэтому метод будет выполняться синхронно. Воспользуйтесь оператором await для ожидания неблокирующих вызовов API или оператором await Task.Run(...) для выполнения связанных с ЦП заданий в фоновом потоке.
+  ClassMainCharacter.cs(67,30): warning CS8600: Преобразование литерала, допускающего значение NULL или возможного значения NULL в тип, не допускающий значение NULL.
+  ClassMainCharacter.cs(216,39): warning CS8600: Преобразование литерала, допускающего значение NULL или возможного значения NULL в тип, не допускающий значение NULL.
+  ClassMainCharacter.cs(222,39): warning CS8600: Преобразование литерала, допускающего значение NULL или возможного значения NULL в тип, не допускающий значение NULL.
+  ClassMainCharacter.cs(228,39): warning CS8600: Преобразование литерала, допускающего значение NULL или возможного значения NULL в тип, не допускающий значение NULL.
+  ClassMainCharacter.cs(240,39): warning CS8600: Преобразование литерала, допускающего значение NULL или возможного значения NULL в тип, не допускающий значение NULL.
+  ClassMainCharacter.cs(246,39): warning CS8600: Преобразование литерала, допускающего значение NULL или возможного значения NULL в тип, не допускающий значение NULL.
+  ClassMainCharacter.cs(252,39): warning CS8600: Преобразование литерала, допускающего значение NULL или возможного значения NULL в тип, не допускающий значение NULL.
+  ClassMainCharacter.cs(299,43): warning CS8600: Преобразование литерала, допускающего значение NULL или возможного значения NULL в тип, не допускающий значение NULL.
+  ClassMainCharacter.cs(314,41): warning CS8600: Преобразование литерала, допускающего значение NULL или возможного значения NULL в тип, не допускающий значение NULL.
+  ClassMainCharacter.cs(335,43): warning CS8600: Преобразование литерала, допускающего значение NULL или возможного значения NULL в тип, не допускающий значение NULL.
+  ClassMainCharacter.cs(350,41): warning CS8600: Преобразование литерала, допускающего значение NULL или возможного значения NULL в тип, не допускающий значение NULL.
+  Form1.cs(2465,45): warning CS8600: Преобразование литерала, допускающего значение NULL или возможного значения NULL в тип, не допускающий значение NULL.
+  FormBattle.cs(154,29): warning CS8600: Преобразование литерала, допускающего значение NULL или возможного значения NULL в тип, не допускающий значение NULL.
+  FormBattle.cs(166,29): warning CS8600: Преобразование литерала, допускающего значение NULL или возможного значения NULL в тип, не допускающий значение NULL.
+  FormBattle.cs(178,29): warning CS8600: Преобразование литерала, допускающего значение NULL или возможного значения NULL в тип, не допускающий значение NULL.
+  FormEquipment.cs(155,29): warning CS8600: Преобразование литерала, допускающего значение NULL или возможного значения NULL в тип, не допускающий значение NULL.
+  FormEquipment.cs(227,29): warning CS8600: Преобразование литерала, допускающего значение NULL или возможного значения NULL в тип, не допускающий значение NULL.
+  FormEquipment.cs(240,29): warning CS8600: Преобразование литерала, допускающего значение NULL или возможного значения NULL в тип, не допускающий значение NULL.
+  FormEquipment.cs(253,29): warning CS8600: Преобразование литерала, допускающего значение NULL или возможного значения NULL в тип, не допускающий значение NULL.
+  FormForge.cs(331,29): warning CS8600: Преобразование литерала, допускающего значение NULL или возможного значения NULL в тип, не допускающий значение NULL.
+  FormForge.cs(392,29): warning CS8600: Преобразование литерала, допускающего значение NULL или возможного значения NULL в тип, не допускающий значение NULL.
+  FormForge.cs(399,43): warning CS8600: Преобразование литерала, допускающего значение NULL или возможного значения NULL в тип, не допускающий значение NULL.
+  FormForge.cs(579,29): warning CS8600: Преобразование литерала, допускающего значение NULL или возможного значения NULL в тип, не допускающий значение NULL.
+  FormForge.cs(611,48): warning CS8600: Преобразование литерала, допускающего значение NULL или возможного значения NULL в тип, не допускающий значение NULL.
+  Inventory.cs(381,29): warning CS8600: Преобразование литерала, допускающего значение NULL или возможного значения NULL в тип, не допускающий значение NULL.
+  FormBattle.cs(89,26): warning CS8601: Возможно, назначение-ссылка, допускающее значение NULL.
+  ClassMainCharacter.cs(217,55): warning CS8602: Разыменование вероятной пустой ссылки.
+  ClassMainCharacter.cs(223,69): warning CS8602: Разыменование вероятной пустой ссылки.
+  ClassMainCharacter.cs(229,69): warning CS8602: Разыменование вероятной пустой ссылки.
+  ClassMainCharacter.cs(241,55): warning CS8602: Разыменование вероятной пустой ссылки.
+  ClassMainCharacter.cs(247,69): warning CS8602: Разыменование вероятной пустой ссылки.
+  ClassMainCharacter.cs(253,69): warning CS8602: Разыменование вероятной пустой ссылки.
+  ClassMainCharacter.cs(301,25): warning CS8602: Разыменование вероятной пустой ссылки.
+  ClassMainCharacter.cs(316,25): warning CS8602: Разыменование вероятной пустой ссылки.
+  ClassMainCharacter.cs(337,25): warning CS8602: Разыменование вероятной пустой ссылки.
+  ClassMainCharacter.cs(352,25): warning CS8602: Разыменование вероятной пустой ссылки.
+  FormEquipment.cs(158,17): warning CS8602: Разыменование вероятной пустой ссылки.
+  FormEquipment.cs(232,17): warning CS8602: Разыменование вероятной пустой ссылки.
+  FormEquipment.cs(245,17): warning CS8602: Разыменование вероятной пустой ссылки.
+  FormEquipment.cs(258,17): warning CS8602: Разыменование вероятной пустой ссылки.
+  FormForge.cs(402,42): warning CS8602: Разыменование вероятной пустой ссылки.
+  FormForge.cs(582,17): warning CS8602: Разыменование вероятной пустой ссылки.
+  FormForge.cs(612,17): warning CS8602: Разыменование вероятной пустой ссылки.
+  Inventory.cs(384,17): warning CS8602: Разыменование вероятной пустой ссылки.
+  Form1.cs(1954,20): warning CS8603: Возможно, возврат ссылки, допускающей значение NULL.
+  FormBattle.cs(139,20): warning CS8603: Возможно, возврат ссылки, допускающей значение NULL.
+  FormForge.cs(302,20): warning CS8603: Возможно, возврат ссылки, допускающей значение NULL.
+  FormForge.cs(338,45): warning CS8604: Возможно, аргумент-ссылка, допускающий значение NULL, для параметра "button" в "void FormForge.AddPicturesToTheSellButtons(Button button)".
+  FormForge.cs(394,46): warning CS8604: Возможно, аргумент-ссылка, допускающий значение NULL, для параметра "button_vr" в "void FormAcceptBuy.ChangeActiveButton(Button button_vr)".
+  Biome\Biome.cs(13,16): warning CS8618: поле "pictureBoxStorage", не допускающий значения NULL, должен содержать значение, отличное от NULL, при выходе из конструктора. Рассмотрите возможность добавления модификатора "required" или объявления значения поле, допускающего значение NULL.
+  ClassMainCharacter.cs(26,16): warning CS8618: свойство "AccessoriesPictureBox", не допускающий значения NULL, должен содержать значение, отличное от NULL, при выходе из конструктора. Рассмотрите возможность добавления модификатора "required" или объявления значения свойство, допускающего значение NULL.
+  FormAcceptBuy.cs(16,30): warning CS8618: поле "button", не допускающий значения NULL, должен содержать значение, отличное от NULL, при выходе из конструктора. Рассмотрите возможность добавления модификатора "required" или объявления значения поле, допускающего значение NULL.
+  FormBattle.cs(56,16): warning CS8618: свойство "ClassEnemy", не допускающий значения NULL, должен содержать значение, отличное от NULL, при выходе из конструктора. Рассмотрите возможность добавления модификатора "required" или объявления значения свойство, допускающего значение NULL.
+  FormEquipment.cs(47,16): warning CS8618: свойство "ArmorPictureBox", не допускающий значения NULL, должен содержать значение, отличное от NULL, при выходе из конструктора. Рассмотрите возможность добавления модификатора "required" или объявления значения свойство, допускающего значение NULL.
+  FormEquipment.cs(47,16): warning CS8618: свойство "WeaponPictureBox", не допускающий значения NULL, должен содержать значение, отличное от NULL, при выходе из конструктора. Рассмотрите возможность добавления модификатора "required" или объявления значения свойство, допускающего значение NULL.
+  FormEquipment.cs(47,16): warning CS8618: свойство "AccessoriesPictureBox", не допускающий значения NULL, должен содержать значение, отличное от NULL, при выходе из конструктора. Рассмотрите возможность добавления модификатора "required" или объявления значения свойство, допускающего значение NULL.
+  Inventory.cs(59,16): warning CS8618: поле "ClassMainCharacterPictureBox", не допускающий значения NULL, должен содержать значение, отличное от NULL, при выходе из конструктора. Рассмотрите возможность добавления модификатора "required" или объявления значения поле, допускающего значение NULL.
+  Inventory.cs(59,16): warning CS8618: поле "ClassMainCharacter", не допускающий значения NULL, должен содержать значение, отличное от NULL, при выходе из конструктора. Рассмотрите возможность добавления модификатора "required" или объявления значения поле, допускающего значение NULL.
+  Form1.cs(229,43): warning CS8622: Допустимость значений NULL для ссылочных типов в типе параметра "sender" объекта "void FormMap.FormMap_Click(object sender, EventArgs e)" не соответствует целевому объекту делегирования "EventHandler" (возможно, из-за атрибутов допустимости значений NULL).
+  Form1.cs(274,73): warning CS8622: Допустимость значений NULL для ссылочных типов в типе параметра "sender" объекта "void FormMap.FormQuest_VisibleChanged(object sender, EventArgs e)" не соответствует целевому объекту делегирования "EventHandler" (возможно, из-за атрибутов допустимости значений NULL).
+  Form1.cs(373,43): warning CS8622: Допустимость значений NULL для ссылочных типов в типе параметра "sender" объекта "void FormMap.FormMap_Click(object sender, EventArgs e)" не соответствует целевому объекту делегирования "EventHandler" (возможно, из-за атрибутов допустимости значений NULL).
+  Form1.cs(403,43): warning CS8622: Допустимость значений NULL для ссылочных типов в типе параметра "sender" объекта "void FormMap.FormMap_Click(object sender, EventArgs e)" не соответствует целевому объекту делегирования "EventHandler" (возможно, из-за атрибутов допустимости значений NULL).
+  Form1.cs(433,43): warning CS8622: Допустимость значений NULL для ссылочных типов в типе параметра "sender" объекта "void FormMap.FormMap_Click(object sender, EventArgs e)" не соответствует целевому объекту делегирования "EventHandler" (возможно, из-за атрибутов допустимости значений NULL).
+  Form1.cs(463,43): warning CS8622: Допустимость значений NULL для ссылочных типов в типе параметра "sender" объекта "void FormMap.FormMap_Click(object sender, EventArgs e)" не соответствует целевому объекту делегирования "EventHandler" (возможно, из-за атрибутов допустимости значений NULL).
+  Form1.cs(2478,54): warning CS8622: Допустимость значений NULL для ссылочных типов в типе параметра "sender" объекта "void FormMap.FormMap_Click(object sender, EventArgs e)" не соответствует целевому объекту делегирования "EventHandler" (возможно, из-за атрибутов допустимости значений NULL).
+  Form1.cs(2703,83): warning CS8622: Допустимость значений NULL для ссылочных типов в типе параметра "sender" объекта "void FormMap.FormQuest_VisibleChanged(object sender, EventArgs e)" не соответствует целевому объекту делегирования "EventHandler" (возможно, из-за атрибутов допустимости значений NULL).
+  Form1.cs(2711,83): warning CS8622: Допустимость значений NULL для ссылочных типов в типе параметра "sender" объекта "void FormMap.FormQuest_VisibleChanged(object sender, EventArgs e)" не соответствует целевому объекту делегирования "EventHandler" (возможно, из-за атрибутов допустимости значений NULL).
+  Form1.cs(2723,80): warning CS8622: Допустимость значений NULL для ссылочных типов в типе параметра "sender" объекта "void FormMap.FormQuest_VisibleChanged(object sender, EventArgs e)" не соответствует целевому объекту делегирования "EventHandler" (возможно, из-за атрибутов допустимости значений NULL).
+  Form1.cs(2731,80): warning CS8622: Допустимость значений NULL для ссылочных типов в типе параметра "sender" объекта "void FormMap.FormQuest_VisibleChanged(object sender, EventArgs e)" не соответствует целевому объекту делегирования "EventHandler" (возможно, из-за атрибутов допустимости значений NULL).
+  FormBattle.cs(81,35): warning CS8622: Допустимость значений NULL для ссылочных типов в типе параметра "sender" объекта "void FormBattle.buttonAttack_Click(object sender, EventArgs e)" не соответствует целевому объекту делегирования "EventHandler" (возможно, из-за атрибутов допустимости значений NULL).
+  FormBattle.cs(82,39): warning CS8622: Допустимость значений NULL для ссылочных типов в типе параметра "sender" объекта "void FormBattle.buttonProtection_Click(object sender, EventArgs e)" не соответствует целевому объекту делегирования "EventHandler" (возможно, из-за атрибутов допустимости значений NULL).
+  FormBattle.cs(83,35): warning CS8622: Допустимость значений NULL для ссылочных типов в типе параметра "sender" объекта "void FormBattle.buttonAction_Click(object sender, EventArgs e)" не соответствует целевому объекту делегирования "EventHandler" (возможно, из-за атрибутов допустимости значений NULL).
+  FormEquipment.cs(54,39): warning CS8622: Допустимость значений NULL для ссылочных типов в типе параметра "sender" объекта "void FormEquipment.button_MouseHover(object sender, EventArgs e)" не соответствует целевому объекту делегирования "EventHandler" (возможно, из-за атрибутов допустимости значений NULL).
+  FormEquipment.cs(55,40): warning CS8622: Допустимость значений NULL для ссылочных типов в типе параметра "sender" объекта "void FormEquipment.button_MouseHover(object sender, EventArgs e)" не соответствует целевому объекту делегирования "EventHandler" (возможно, из-за атрибутов допустимости значений NULL).
+  FormEquipment.cs(56,45): warning CS8622: Допустимость значений NULL для ссылочных типов в типе параметра "sender" объекта "void FormEquipment.button_MouseHover(object sender, EventArgs e)" не соответствует целевому объекту делегирования "EventHandler" (возможно, из-за атрибутов допустимости значений NULL).
+  FormEquipment.cs(58,39): warning CS8622: Допустимость значений NULL для ссылочных типов в типе параметра "sender" объекта "void FormEquipment.button_MouseLeave(object sender, EventArgs e)" не соответствует целевому объекту делегирования "EventHandler" (возможно, из-за атрибутов допустимости значений NULL).
+  FormEquipment.cs(59,40): warning CS8622: Допустимость значений NULL для ссылочных типов в типе параметра "sender" объекта "void FormEquipment.button_MouseLeave(object sender, EventArgs e)" не соответствует целевому объекту делегирования "EventHandler" (возможно, из-за атрибутов допустимости значений NULL).
+  FormEquipment.cs(60,45): warning CS8622: Допустимость значений NULL для ссылочных типов в типе параметра "sender" объекта "void FormEquipment.button_MouseLeave(object sender, EventArgs e)" не соответствует целевому объекту делегирования "EventHandler" (возможно, из-за атрибутов допустимости значений NULL).
+  FormForge.cs(66,40): warning CS8622: Допустимость значений NULL для ссылочных типов в типе параметра "sender" объекта "void FormForge.button_MouseClickView(object sender, EventArgs e)" не соответствует целевому объекту делегирования "MouseEventHandler" (возможно, из-за атрибутов допустимости значений NULL).
+  FormForge.cs(67,39): warning CS8622: Допустимость значений NULL для ссылочных типов в типе параметра "sender" объекта "void FormForge.button_MouseClickView(object sender, EventArgs e)" не соответствует целевому объекту делегирования "MouseEventHandler" (возможно, из-за атрибутов допустимости значений NULL).
+  FormForge.cs(68,45): warning CS8622: Допустимость значений NULL для ссылочных типов в типе параметра "sender" объекта "void FormForge.button_MouseClickView(object sender, EventArgs e)" не соответствует целевому объекту делегирования "MouseEventHandler" (возможно, из-за атрибутов допустимости значений NULL).
+  FormForge.cs(70,40): warning CS8622: Допустимость значений NULL для ссылочных типов в типе параметра "sender" объекта "void FormForge.buttonWeapon_MouseClick(object sender, EventArgs e)" не соответствует целевому объекту делегирования "MouseEventHandler" (возможно, из-за атрибутов допустимости значений NULL).
+  FormForge.cs(71,39): warning CS8622: Допустимость значений NULL для ссылочных типов в типе параметра "sender" объекта "void FormForge.buttonArmor_MouseClick(object sender, EventArgs e)" не соответствует целевому объекту делегирования "MouseEventHandler" (возможно, из-за атрибутов допустимости значений NULL).
+  FormForge.cs(72,45): warning CS8622: Допустимость значений NULL для ссылочных типов в типе параметра "sender" объекта "void FormForge.buttonAccessories_MouseClick(object sender, EventArgs e)" не соответствует целевому объекту делегирования "MouseEventHandler" (возможно, из-за атрибутов допустимости значений NULL).
+  FormForge.cs(87,39): warning CS8622: Допустимость значений NULL для ссылочных типов в типе параметра "sender" объекта "void FormForge.buttonSell_MouseClickBue(object sender, EventArgs e)" не соответствует целевому объекту делегирования "MouseEventHandler" (возможно, из-за атрибутов допустимости значений NULL).
+  FormForge.cs(88,39): warning CS8622: Допустимость значений NULL для ссылочных типов в типе параметра "sender" объекта "void FormForge.buttonSell_MouseClickBue(object sender, EventArgs e)" не соответствует целевому объекту делегирования "MouseEventHandler" (возможно, из-за атрибутов допустимости значений NULL).
+  FormForge.cs(89,39): warning CS8622: Допустимость значений NULL для ссылочных типов в типе параметра "sender" объекта "void FormForge.buttonSell_MouseClickBue(object sender, EventArgs e)" не соответствует целевому объекту делегирования "MouseEventHandler" (возможно, из-за атрибутов допустимости значений NULL).
+  FormForge.cs(90,39): warning CS8622: Допустимость значений NULL для ссылочных типов в типе параметра "sender" объекта "void FormForge.buttonSell_MouseClickBue(object sender, EventArgs e)" не соответствует целевому объекту делегирования "MouseEventHandler" (возможно, из-за атрибутов допустимости значений NULL).
+  FormForge.cs(91,39): warning CS8622: Допустимость значений NULL для ссылочных типов в типе параметра "sender" объекта "void FormForge.buttonSell_MouseClickBue(object sender, EventArgs e)" не соответствует целевому объекту делегирования "MouseEventHandler" (возможно, из-за атрибутов допустимости значений NULL).
+  FormForge.cs(92,39): warning CS8622: Допустимость значений NULL для ссылочных типов в типе параметра "sender" объекта "void FormForge.buttonSell_MouseClickBue(object sender, EventArgs e)" не соответствует целевому объекту делегирования "MouseEventHandler" (возможно, из-за атрибутов допустимости значений NULL).
+  FormForge.cs(93,39): warning CS8622: Допустимость значений NULL для ссылочных типов в типе параметра "sender" объекта "void FormForge.buttonSell_MouseClickBue(object sender, EventArgs e)" не соответствует целевому объекту делегирования "MouseEventHandler" (возможно, из-за атрибутов допустимости значений NULL).
+  FormForge.cs(94,39): warning CS8622: Допустимость значений NULL для ссылочных типов в типе параметра "sender" объекта "void FormForge.buttonSell_MouseClickBue(object sender, EventArgs e)" не соответствует целевому объекту делегирования "MouseEventHandler" (возможно, из-за атрибутов допустимости значений NULL).
+  FormForge.cs(96,39): warning CS8622: Допустимость значений NULL для ссылочных типов в типе параметра "sender" объекта "void FormForge.button_MouseHover(object sender, EventArgs e)" не соответствует целевому объекту делегирования "EventHandler" (возможно, из-за атрибутов допустимости значений NULL).
+  FormForge.cs(97,39): warning CS8622: Допустимость значений NULL для ссылочных типов в типе параметра "sender" объекта "void FormForge.button_MouseHover(object sender, EventArgs e)" не соответствует целевому объекту делегирования "EventHandler" (возможно, из-за атрибутов допустимости значений NULL).
+  FormForge.cs(98,39): warning CS8622: Допустимость значений NULL для ссылочных типов в типе параметра "sender" объекта "void FormForge.button_MouseHover(object sender, EventArgs e)" не соответствует целевому объекту делегирования "EventHandler" (возможно, из-за атрибутов допустимости значений NULL).
+  FormForge.cs(99,39): warning CS8622: Допустимость значений NULL для ссылочных типов в типе параметра "sender" объекта "void FormForge.button_MouseHover(object sender, EventArgs e)" не соответствует целевому объекту делегирования "EventHandler" (возможно, из-за атрибутов допустимости значений NULL).
+  FormForge.cs(100,39): warning CS8622: Допустимость значений NULL для ссылочных типов в типе параметра "sender" объекта "void FormForge.button_MouseHover(object sender, EventArgs e)" не соответствует целевому объекту делегирования "EventHandler" (возможно, из-за атрибутов допустимости значений NULL).
+  FormForge.cs(101,39): warning CS8622: Допустимость значений NULL для ссылочных типов в типе параметра "sender" объекта "void FormForge.button_MouseHover(object sender, EventArgs e)" не соответствует целевому объекту делегирования "EventHandler" (возможно, из-за атрибутов допустимости значений NULL).
+  FormForge.cs(102,39): warning CS8622: Допустимость значений NULL для ссылочных типов в типе параметра "sender" объекта "void FormForge.button_MouseHover(object sender, EventArgs e)" не соответствует целевому объекту делегирования "EventHandler" (возможно, из-за атрибутов допустимости значений NULL).
+  FormForge.cs(103,39): warning CS8622: Допустимость значений NULL для ссылочных типов в типе параметра "sender" объекта "void FormForge.button_MouseHover(object sender, EventArgs e)" не соответствует целевому объекту делегирования "EventHandler" (возможно, из-за атрибутов допустимости значений NULL).
+  FormForge.cs(105,39): warning CS8622: Допустимость значений NULL для ссылочных типов в типе параметра "sender" объекта "void FormForge.buttonSell_MouseLeave(object sender, EventArgs e)" не соответствует целевому объекту делегирования "EventHandler" (возможно, из-за атрибутов допустимости значений NULL).
+  FormForge.cs(106,39): warning CS8622: Допустимость значений NULL для ссылочных типов в типе параметра "sender" объекта "void FormForge.buttonSell_MouseLeave(object sender, EventArgs e)" не соответствует целевому объекту делегирования "EventHandler" (возможно, из-за атрибутов допустимости значений NULL).
+  FormForge.cs(107,39): warning CS8622: Допустимость значений NULL для ссылочных типов в типе параметра "sender" объекта "void FormForge.buttonSell_MouseLeave(object sender, EventArgs e)" не соответствует целевому объекту делегирования "EventHandler" (возможно, из-за атрибутов допустимости значений NULL).
+  FormForge.cs(108,39): warning CS8622: Допустимость значений NULL для ссылочных типов в типе параметра "sender" объекта "void FormForge.buttonSell_MouseLeave(object sender, EventArgs e)" не соответствует целевому объекту делегирования "EventHandler" (возможно, из-за атрибутов допустимости значений NULL).
+  FormForge.cs(109,39): warning CS8622: Допустимость значений NULL для ссылочных типов в типе параметра "sender" объекта "void FormForge.buttonSell_MouseLeave(object sender, EventArgs e)" не соответствует целевому объекту делегирования "EventHandler" (возможно, из-за атрибутов допустимости значений NULL).
+  FormForge.cs(110,39): warning CS8622: Допустимость значений NULL для ссылочных типов в типе параметра "sender" объекта "void FormForge.buttonSell_MouseLeave(object sender, EventArgs e)" не соответствует целевому объекту делегирования "EventHandler" (возможно, из-за атрибутов допустимости значений NULL).
+  FormForge.cs(111,39): warning CS8622: Допустимость значений NULL для ссылочных типов в типе параметра "sender" объекта "void FormForge.buttonSell_MouseLeave(object sender, EventArgs e)" не соответствует целевому объекту делегирования "EventHandler" (возможно, из-за атрибутов допустимости значений NULL).
+  FormForge.cs(112,39): warning CS8622: Допустимость значений NULL для ссылочных типов в типе параметра "sender" объекта "void FormForge.buttonSell_MouseLeave(object sender, EventArgs e)" не соответствует целевому объекту делегирования "EventHandler" (возможно, из-за атрибутов допустимости значений NULL).
+  FormForge.cs(115,45): warning CS8622: Допустимость значений NULL для ссылочных типов в типе параметра "sender" объекта "void FormForge.FormAcceptBuy_VisibleChanged(object sender, EventArgs e)" не соответствует целевому объекту делегирования "EventHandler" (возможно, из-за атрибутов допустимости значений NULL).
+  FormTrader.cs(25,32): warning CS8622: Допустимость значений NULL для ссылочных типов в типе параметра "sender" объекта "void FormTrader.labelExit_Click(object sender, EventArgs e)" не соответствует целевому объекту делегирования "EventHandler" (возможно, из-за атрибутов допустимости значений NULL).
+  Inventory.cs(112,35): warning CS8622: Допустимость значений NULL для ссылочных типов в типе параметра "sender" объекта "void FormInventory.button_MouseHover(object sender, EventArgs e)" не соответствует целевому объекту делегирования "EventHandler" (возможно, из-за атрибутов допустимости значений NULL).
+  Inventory.cs(113,35): warning CS8622: Допустимость значений NULL для ссылочных типов в типе параметра "sender" объекта "void FormInventory.button_MouseHover(object sender, EventArgs e)" не соответствует целевому объекту делегирования "EventHandler" (возможно, из-за атрибутов допустимости значений NULL).
+  Inventory.cs(114,35): warning CS8622: Допустимость значений NULL для ссылочных типов в типе параметра "sender" объекта "void FormInventory.button_MouseHover(object sender, EventArgs e)" не соответствует целевому объекту делегирования "EventHandler" (возможно, из-за атрибутов допустимости значений NULL).
+  Inventory.cs(115,35): warning CS8622: Допустимость значений NULL для ссылочных типов в типе параметра "sender" объекта "void FormInventory.button_MouseHover(object sender, EventArgs e)" не соответствует целевому объекту делегирования "EventHandler" (возможно, из-за атрибутов допустимости значений NULL).
+  Inventory.cs(116,35): warning CS8622: Допустимость значений NULL для ссылочных типов в типе параметра "sender" объекта "void FormInventory.button_MouseHover(object sender, EventArgs e)" не соответствует целевому объекту делегирования "EventHandler" (возможно, из-за атрибутов допустимости значений NULL).
+  Inventory.cs(117,35): warning CS8622: Допустимость значений NULL для ссылочных типов в типе параметра "sender" объекта "void FormInventory.button_MouseHover(object sender, EventArgs e)" не соответствует целевому объекту делегирования "EventHandler" (возможно, из-за атрибутов допустимости значений NULL).
+  Inventory.cs(118,35): warning CS8622: Допустимость значений NULL для ссылочных типов в типе параметра "sender" объекта "void FormInventory.button_MouseHover(object sender, EventArgs e)" не соответствует целевому объекту делегирования "EventHandler" (возможно, из-за атрибутов допустимости значений NULL).
+  Inventory.cs(119,35): warning CS8622: Допустимость значений NULL для ссылочных типов в типе параметра "sender" объекта "void FormInventory.button_MouseHover(object sender, EventArgs e)" не соответствует целевому объекту делегирования "EventHandler" (возможно, из-за атрибутов допустимости значений NULL).
+  Inventory.cs(121,35): warning CS8622: Допустимость значений NULL для ссылочных типов в типе параметра "sender" объекта "void FormInventory.button_MouseLeave(object sender, EventArgs e)" не соответствует целевому объекту делегирования "EventHandler" (возможно, из-за атрибутов допустимости значений NULL).
+  Inventory.cs(122,35): warning CS8622: Допустимость значений NULL для ссылочных типов в типе параметра "sender" объекта "void FormInventory.button_MouseLeave(object sender, EventArgs e)" не соответствует целевому объекту делегирования "EventHandler" (возможно, из-за атрибутов допустимости значений NULL).
+  Inventory.cs(123,35): warning CS8622: Допустимость значений NULL для ссылочных типов в типе параметра "sender" объекта "void FormInventory.button_MouseLeave(object sender, EventArgs e)" не соответствует целевому объекту делегирования "EventHandler" (возможно, из-за атрибутов допустимости значений NULL).
+  Inventory.cs(124,35): warning CS8622: Допустимость значений NULL для ссылочных типов в типе параметра "sender" объекта "void FormInventory.button_MouseLeave(object sender, EventArgs e)" не соответствует целевому объекту делегирования "EventHandler" (возможно, из-за атрибутов допустимости значений NULL).
+  Inventory.cs(125,35): warning CS8622: Допустимость значений NULL для ссылочных типов в типе параметра "sender" объекта "void FormInventory.button_MouseLeave(object sender, EventArgs e)" не соответствует целевому объекту делегирования "EventHandler" (возможно, из-за атрибутов допустимости значений NULL).
+  Inventory.cs(126,35): warning CS8622: Допустимость значений NULL для ссылочных типов в типе параметра "sender" объекта "void FormInventory.button_MouseLeave(object sender, EventArgs e)" не соответствует целевому объекту делегирования "EventHandler" (возможно, из-за атрибутов допустимости значений NULL).
+  Inventory.cs(127,35): warning CS8622: Допустимость значений NULL для ссылочных типов в типе параметра "sender" объекта "void FormInventory.button_MouseLeave(object sender, EventArgs e)" не соответствует целевому объекту делегирования "EventHandler" (возможно, из-за атрибутов допустимости значений NULL).
+  Inventory.cs(128,35): warning CS8622: Допустимость значений NULL для ссылочных типов в типе параметра "sender" объекта "void FormInventory.button_MouseLeave(object sender, EventArgs e)" не соответствует целевому объекту делегирования "EventHandler" (возможно, из-за атрибутов допустимости значений NULL).
+  Inventory.cs(147,59): warning CS8622: Допустимость значений NULL для ссылочных типов в типе параметра "sender" объекта "void FormInventory.List_Changed(object sender, NotifyCollectionChangedEventArgs e)" не соответствует целевому объекту делегирования "NotifyCollectionChangedEventHandler" (возможно, из-за атрибутов допустимости значений NULL).
+  Inventory.cs(148,57): warning CS8622: Допустимость значений NULL для ссылочных типов в типе параметра "sender" объекта "void FormInventory.List_Changed(object sender, NotifyCollectionChangedEventArgs e)" не соответствует целевому объекту делегирования "NotifyCollectionChangedEventHandler" (возможно, из-за атрибутов допустимости значений NULL).
+  Inventory.cs(150,34): warning CS8622: Допустимость значений NULL для ссылочных типов в типе параметра "sender" объекта "void FormInventory.Mouse_Down(object sender, MouseEventArgs e)" не соответствует целевому объекту делегирования "MouseEventHandler" (возможно, из-за атрибутов допустимости значений NULL).
+  Inventory.cs(151,34): warning CS8622: Допустимость значений NULL для ссылочных типов в типе параметра "sender" объекта "void FormInventory.Mouse_Down(object sender, MouseEventArgs e)" не соответствует целевому объекту делегирования "MouseEventHandler" (возможно, из-за атрибутов допустимости значений NULL).
+  Inventory.cs(152,34): warning CS8622: Допустимость значений NULL для ссылочных типов в типе параметра "sender" объекта "void FormInventory.Mouse_Down(object sender, MouseEventArgs e)" не соответствует целевому объекту делегирования "MouseEventHandler" (возможно, из-за атрибутов допустимости значений NULL).
+  Inventory.cs(153,34): warning CS8622: Допустимость значений NULL для ссылочных типов в типе параметра "sender" объекта "void FormInventory.Mouse_Down(object sender, MouseEventArgs e)" не соответствует целевому объекту делегирования "MouseEventHandler" (возможно, из-за атрибутов допустимости значений NULL).
+  Inventory.cs(154,34): warning CS8622: Допустимость значений NULL для ссылочных типов в типе параметра "sender" объекта "void FormInventory.Mouse_Down(object sender, MouseEventArgs e)" не соответствует целевому объекту делегирования "MouseEventHandler" (возможно, из-за атрибутов допустимости значений NULL).
+  Inventory.cs(155,34): warning CS8622: Допустимость значений NULL для ссылочных типов в типе параметра "sender" объекта "void FormInventory.Mouse_Down(object sender, MouseEventArgs e)" не соответствует целевому объекту делегирования "MouseEventHandler" (возможно, из-за атрибутов допустимости значений NULL).
+  Inventory.cs(156,34): warning CS8622: Допустимость значений NULL для ссылочных типов в типе параметра "sender" объекта "void FormInventory.Mouse_Down(object sender, MouseEventArgs e)" не соответствует целевому объекту делегирования "MouseEventHandler" (возможно, из-за атрибутов допустимости значений NULL).
+  Inventory.cs(157,34): warning CS8622: Допустимость значений NULL для ссылочных типов в типе параметра "sender" объекта "void FormInventory.Mouse_Down(object sender, MouseEventArgs e)" не соответствует целевому объекту делегирования "MouseEventHandler" (возможно, из-за атрибутов допустимости значений NULL).
+  ClassMainCharacter.cs(149,31): warning CS8625: Литерал, равный NULL, не может быть преобразован в ссылочный тип, не допускающий значение NULL.
+  ClassMainCharacter.cs(157,32): warning CS8625: Литерал, равный NULL, не может быть преобразован в ссылочный тип, не допускающий значение NULL.
+  ClassMainCharacter.cs(166,37): warning CS8625: Литерал, равный NULL, не может быть преобразован в ссылочный тип, не допускающий значение NULL.
+  Form1.cs(320,51): warning CS8625: Литерал, равный NULL, не может быть преобразован в ссылочный тип, не допускающий значение NULL.
+  FormEquipment.cs(233,35): warning CS8625: Литерал, равный NULL, не может быть преобразован в ссылочный тип, не допускающий значение NULL.
+  FormEquipment.cs(246,36): warning CS8625: Литерал, равный NULL, не может быть преобразован в ссылочный тип, не допускающий значение NULL.
+  FormEquipment.cs(259,41): warning CS8625: Литерал, равный NULL, не может быть преобразован в ссылочный тип, не допускающий значение NULL.
+  FormEquipment.cs(322,36): warning CS8625: Литерал, равный NULL, не может быть преобразован в ссылочный тип, не допускающий значение NULL.
+  FormEquipment.cs(327,35): warning CS8625: Литерал, равный NULL, не может быть преобразован в ссылочный тип, не допускающий значение NULL.
+  FormEquipment.cs(333,41): warning CS8625: Литерал, равный NULL, не может быть преобразован в ссылочный тип, не допускающий значение NULL.
+  FormTrader.cs(29,53): warning CS8625: Литерал, равный NULL, не может быть преобразован в ссылочный тип, не допускающий значение NULL.
+  Inventory.cs(57,41): warning CS8625: Литерал, равный NULL, не может быть преобразован в ссылочный тип, не допускающий значение NULL.
+  Inventory.cs(691,35): warning CS8625: Литерал, равный NULL, не может быть преобразован в ссылочный тип, не допускающий значение NULL.
+  Inventory.cs(705,35): warning CS8625: Литерал, равный NULL, не может быть преобразован в ссылочный тип, не допускающий значение NULL.
+  Battle\Enemy\ClassEnemy.cs(67,21): info CA1822: Член "Dodge" не обращается к данным экземпляров, поэтому его можно пометить как статический.
+  Battle\Enemy\ClassEnemy.cs(85,20): info CA1822: Член "CalculateWithProtected" не обращается к данным экземпляров, поэтому его можно пометить как статический.
+  Biome\ClassBiomeField.cs(44,23): info CA1822: Член "WrapText" не обращается к данным экземпляров, поэтому его можно пометить как статический.
+  ClassMainCharacter.cs(91,21): info CA1822: Член "Dodge" не обращается к данным экземпляров, поэтому его можно пометить как статический.
+  ClassMainCharacter.cs(192,21): info CA1822: Член "TryToLeaveTheBattle" не обращается к данным экземпляров, поэтому его можно пометить как статический.
+  Form1.cs(1368,20): info CA1822: Член "NumberOfNeighbours" не обращается к данным экземпляров, поэтому его можно пометить как статический.
+  Form1.cs(1379,21): info CA1822: Член "Features" не обращается к данным экземпляров, поэтому его можно пометить как статический.
+  Form1.cs(1485,23): info CA1822: Член "CreateObject" не обращается к данным экземпляров, поэтому его можно пометить как статический.
+  Form1.cs(1956,22): info CA1822: Член "GetImage" не обращается к данным экземпляров, поэтому его можно пометить как статический.
+  Form1.cs(2199,22): info CA1822: Член "GetImageMainCharacter" не обращается к данным экземпляров, поэтому его можно пометить как статический.
+  Form1.cs(2496,23): info CA1822: Член "ConvertEnemyIdToNewBiomeId" не обращается к данным экземпляров, поэтому его можно пометить как статический.
+  FormBattle.cs(506,23): info CA1822: Член "GetNewId" не обращается к данным экземпляров, поэтому его можно пометить как статический.
+  FormBattle.cs(521,21): info CA1822: Член "UpdateLabelWithLimit" не обращается к данным экземпляров, поэтому его можно пометить как статический.
+  FormEquipment.cs(124,22): info CA1822: Член "GetImage" не обращается к данным экземпляров, поэтому его можно пометить как статический.
+  FormForge.cs(167,21): info CA1822: Член "Features" не обращается к данным экземпляров, поэтому его можно пометить как статический.
+  FormForge.cs(180,23): info CA1822: Член "CreateObject" не обращается к данным экземпляров, поэтому его можно пометить как статический.
+  FormForge.cs(304,22): info CA1822: Член "GetImage" не обращается к данным экземпляров, поэтому его можно пометить как статический.
+  FormForge.cs(549,23): info CA1822: Член "ViewTipAndReturnDescription" не обращается к данным экземпляров, поэтому его можно пометить как статический.
+  FormTrader.cs(63,23): info CA1822: Член "WrapText" не обращается к данным экземпляров, поэтому его можно пометить как статический.
+  Inventory.cs(208,21): info CA1822: Член "WithSpaceOrFull" не обращается к данным экземпляров, поэтому его можно пометить как статический.
+  Inventory.cs(270,21): info CA1822: Член "RemoveItemFromList" не обращается к данным экземпляров, поэтому его можно пометить как статический.
+  Inventory.cs(291,21): info CA1822: Член "IsThereItem" не обращается к данным экземпляров, поэтому его можно пометить как статический.
+  Items\ClassItems.cs(15,23): info CA1822: Член "WrapText" не обращается к данным экземпляров, поэтому его можно пометить как статический.
+  Tests\FormTest.cs(19,21): info CA1822: Член "FormTestViewBiome" не обращается к данным экземпляров, поэтому его можно пометить как статический.
+  info CA1824: Пометьте сборки с помощью NeutralResourcesLanguageAttribute
+  FormQuest.cs(178,21): info CA1827: Count() используется там, где можно было бы использовать Any() для повышения производительности.
+  Form1.cs(2714,33): info CA1829: Используйте свойство "Count" вместо Enumerable.Count().
+  FormBattle.cs(201,33): info CA1829: Используйте свойство "Count" вместо Enumerable.Count().
+  Inventory.cs(223,37): info CA1829: Используйте свойство "Count" вместо Enumerable.Count().
+  Inventory.cs(236,36): info CA1829: Используйте свойство "Count" вместо Enumerable.Count().
+  Inventory.cs(294,33): info CA1829: Используйте свойство "Count" вместо Enumerable.Count().
+  Biome\ClassBiomeField.cs(81,46): info CA1830: Удалите вызов ToString и используйте строго типизированную перегрузку StringBuilder.
+  Biome\ClassBiomeField.cs(105,42): info CA1830: Удалите вызов ToString и используйте строго типизированную перегрузку StringBuilder.
+  Biome\ClassBiomeField.cs(115,38): info CA1830: Удалите вызов ToString и используйте строго типизированную перегрузку StringBuilder.
+  FormTrader.cs(100,46): info CA1830: Удалите вызов ToString и используйте строго типизированную перегрузку StringBuilder.
+  FormTrader.cs(124,42): info CA1830: Удалите вызов ToString и используйте строго типизированную перегрузку StringBuilder.
+  FormTrader.cs(134,38): info CA1830: Удалите вызов ToString и используйте строго типизированную перегрузку StringBuilder.
+  Items\ClassItems.cs(52,46): info CA1830: Удалите вызов ToString и используйте строго типизированную перегрузку StringBuilder.
+  Items\ClassItems.cs(76,42): info CA1830: Удалите вызов ToString и используйте строго типизированную перегрузку StringBuilder.
+  Items\ClassItems.cs(86,38): info CA1830: Удалите вызов ToString и используйте строго типизированную перегрузку StringBuilder.
+  Biome\ClassBiomeField.cs(61,46): info CA1861: Выбирать статичные поля, доступные только для чтения ("static readonly"), вместо аргументов постоянного массива, если вызываемый метод вызывается повторно и не изменяет переданный массив
+  FormTrader.cs(80,46): info CA1861: Выбирать статичные поля, доступные только для чтения ("static readonly"), вместо аргументов постоянного массива, если вызываемый метод вызывается повторно и не изменяет переданный массив
+  Items\ClassItems.cs(32,46): info CA1861: Выбирать статичные поля, доступные только для чтения ("static readonly"), вместо аргументов постоянного массива, если вызываемый метод вызывается повторно и не изменяет переданный массив
+  Form1.cs(25,35): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  Form1.cs(28,29): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  Form1.cs(29,29): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  Form1.cs(30,29): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  Form1.cs(31,29): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  Form1.cs(32,35): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  Form1.cs(36,35): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  Form1.cs(40,35): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  Form1.cs(48,35): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  Form1.cs(51,35): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  Form1.cs(53,35): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  Form1.cs(59,35): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  Form1.cs(64,35): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  Form1.cs(70,35): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  Form1.cs(73,29): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  Form1.cs(74,29): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  Form1.cs(75,29): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  Form1.cs(76,29): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  Form1.cs(77,29): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  Form1.cs(78,29): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  Form1.cs(79,29): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  Form1.cs(80,29): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  Form1.cs(82,29): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  Form1.cs(83,29): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  Form1.cs(84,29): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  Form1.cs(85,29): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  Form1.cs(86,29): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  Form1.cs(87,29): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  Form1.cs(88,35): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  Form1.cs(90,35): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  Form1.cs(100,35): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  Form1.cs(107,29): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  Form1.cs(109,29): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  Form1.cs(110,29): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  Form1.cs(111,29): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  Form1.cs(112,35): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  Form1.cs(114,29): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  Form1.cs(119,33): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  Form1.cs(120,37): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  Form1.cs(121,32): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  Form1.cs(122,38): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  Form1.cs(123,35): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  Form1.cs(124,37): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  Form1.cs(125,34): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  Form1.cs(143,28): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  FormAcceptBuy.cs(15,28): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  FormAcceptBuy.cs(16,30): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  FormBattle.cs(17,29): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  FormBattle.cs(18,29): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  FormBattle.cs(19,29): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  FormBattle.cs(21,29): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  FormBattle.cs(22,29): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  FormBattle.cs(24,29): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  FormBattle.cs(25,29): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  FormEquipment.cs(17,29): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  FormEquipment.cs(19,29): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  FormEquipment.cs(20,29): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  FormEquipment.cs(21,29): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  FormEquipment.cs(23,29): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  FormEquipment.cs(24,29): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  FormEquipment.cs(25,29): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  FormEquipment.cs(26,29): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  FormEquipment.cs(27,29): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  FormEquipment.cs(28,29): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  FormEquipment.cs(29,29): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  FormEquipment.cs(30,29): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  FormEquipment.cs(32,29): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  FormEquipment.cs(33,29): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  FormEquipment.cs(34,29): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  FormEquipment.cs(35,29): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  FormEquipment.cs(36,29): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  FormEquipment.cs(37,29): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  FormEquipment.cs(38,29): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  FormEquipment.cs(39,29): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  FormEquipment.cs(40,29): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  FormEquipment.cs(41,29): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  FormForge.cs(21,29): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  FormForge.cs(23,29): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  FormForge.cs(24,29): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  FormForge.cs(26,29): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  FormForge.cs(27,29): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  FormForge.cs(28,29): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  FormForge.cs(29,29): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  FormForge.cs(30,29): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  FormForge.cs(31,29): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  FormForge.cs(32,29): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  FormForge.cs(34,29): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  FormForge.cs(35,29): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  FormForge.cs(36,29): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  FormForge.cs(37,29): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  FormForge.cs(38,29): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  FormForge.cs(39,29): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  FormForge.cs(40,29): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  FormForge.cs(41,29): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  FormForge.cs(42,29): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  FormForge.cs(44,36): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  FormForge.cs(45,36): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  FormForge.cs(46,37): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  FormForge.cs(47,42): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  FormForge.cs(48,42): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  FormForge.cs(49,42): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  FormQuest.cs(23,28): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  FormQuest.cs(24,27): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  FormQuest.cs(25,27): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  Inventory.cs(22,29): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  Inventory.cs(24,29): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  Inventory.cs(25,29): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  Inventory.cs(26,29): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  Inventory.cs(28,29): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  Inventory.cs(30,29): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  Inventory.cs(31,29): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  Inventory.cs(32,29): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  Inventory.cs(33,29): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  Inventory.cs(34,29): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  Inventory.cs(35,29): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  Inventory.cs(36,29): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  Inventory.cs(37,29): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  Inventory.cs(38,29): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  Inventory.cs(40,29): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  Inventory.cs(41,29): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  Inventory.cs(42,29): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  Inventory.cs(43,29): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  Inventory.cs(44,29): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  Inventory.cs(45,29): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  Inventory.cs(46,29): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  Inventory.cs(48,29): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  Inventory.cs(50,58): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  Inventory.cs(51,58): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  Inventory.cs(52,36): info CA2211: Поля, не являющиеся константами, не должны быть видимыми
+  Form1.cs(2765,28): info SYSLIB1054: Пометьте метод \"GetGuiResources\" атрибутом \"LibraryImportAttribute\" вместо \"DllImportAttribute\", чтобы генерировать код маршализации P/Invoke во время компиляции
+Analyzed solution 'C:\Users\ilius\source\repos\Labs\PAREBRIK_ALIVIE\PAREBRIK_ALIVIE.sln' (in 3,4 s)
+
+ 24 CA1822     Пометьте члены как статические
+  1 CA1824     Пометьте сборки с помощью NeutralResourcesLanguageAttribute
+  1 CA1827     Не используйте методы Count() и LongCount(), если можно использовать метод Any()
+  5 CA1829     Используйте свойство Length/Count вместо Count(), если оно доступно
+  9 CA1830     Рекомендация использовать строго типизированные перегрузки методов Append и Insert в StringBuilder
+  3 CA1861     Избегайте использования константных массивов в качестве аргументов
+129 CA2211     Поля, не являющиеся константами, не должны быть видимыми
+  1 CS0105     Директива Using уже использовалась в этом пространстве имен
+  1 CS0162     Обнаружен недостижимый код
+  1 CS0168     Переменная объявлена, но не используется
+  1 CS1998     В асинхронном методе отсутствуют операторы await, будет выполнен синхронный метод
+ 25 CS8600     Преобразование литерала, допускающего значение NULL или возможного значения NULL в тип, не допускающий значение NULL.
+  1 CS8601     Возможно, назначение-ссылка, допускающее значение NULL.
+ 18 CS8602     Разыменование вероятной пустой ссылки.
+  3 CS8603     Возможно, возврат ссылки, допускающей значение NULL.
+  2 CS8604     Возможно, аргумент-ссылка, допускающий значение NULL.
+  9 CS8618     Поле, не допускающее значения NULL, должно содержать значение, отличное от NULL, при выходе из конструктора. Рассмотрите возможность добавления модификатора "required" или объявления значения, допускающего значение NULL.
+ 78 CS8622     Допустимость значений NULL для ссылочных типов в типе параметра не соответствует целевому объекту делегирования (возможно, из-за атрибутов допустимости значений NULL).
+ 14 CS8625     Литерал, равный NULL, не может быть преобразован в ссылочный тип, не допускающий значение NULL.
+  1 SYSLIB1054 Используйте \"LibraryImportAttribute\" вместо \"DllImportAttribute\" для генерирования кода маршализации P/Invoke во время компиляции
+
+327 diagnostics found
